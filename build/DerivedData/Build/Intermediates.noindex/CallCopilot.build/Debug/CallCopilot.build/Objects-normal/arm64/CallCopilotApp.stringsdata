@@ -1,0 +1,296 @@
+{
+  "source": "/Users/webbird/IOS DEV/CallCopilot/CallCopilot/CallCopilotApp.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Open Settings",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 1061
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 1066
+        }
+      },
+      {
+        "comment": "",
+        "key": "SELECT AUDIO SOURCE",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 1168
+        }
+      },
+      {
+        "comment": "",
+        "key": "No active apps detected",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 1176
+        }
+      },
+      {
+        "comment": "",
+        "key": "Close",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 1231
+        }
+      },
+      {
+        "comment": "",
+        "key": "Refresh",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 1222
+        }
+      },
+      {
+        "comment": "",
+        "key": "Listening for customer speech... or type query here...",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 1361
+        }
+      },
+      {
+        "comment": "",
+        "key": "Question: %@",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 1440
+        }
+      },
+      {
+        "comment": "",
+        "key": "Answer:",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 1481
+        }
+      },
+      {
+        "comment": "",
+        "key": "AI Answer • %@",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 1510
+        }
+      },
+      {
+        "comment": "",
+        "key": "Settings & Integration",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 1575
+        }
+      },
+      {
+        "comment": "",
+        "key": "REMOTE WEB APP SYNCHRONIZER",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 1596
+        }
+      },
+      {
+        "comment": "",
+        "key": "Configure the API URL of your web app to load instructions, operating hours, and API keys automatically.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 1600
+        }
+      },
+      {
+        "comment": "",
+        "key": "Last Sync: %@ (%@)",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 1645
+        }
+      },
+      {
+        "comment": "",
+        "key": "Web App Settings URL",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 1604
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sync Now",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 1616
+        }
+      },
+      {
+        "comment": "",
+        "key": "Load Mock Settings",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 1632
+        }
+      },
+      {
+        "comment": "",
+        "key": "GEMINI API KEY",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 1661
+        }
+      },
+      {
+        "comment": "",
+        "key": "API Key",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 1665
+        }
+      },
+      {
+        "comment": "",
+        "key": "LOCAL BUSINESS CONFIGURATION (FALLBACK)",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 1673
+        }
+      },
+      {
+        "comment": "",
+        "key": "Agent Bio & Context:",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 1678
+        }
+      },
+      {
+        "comment": "",
+        "key": "Active Days of Week:",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 1696
+        }
+      },
+      {
+        "comment": "",
+        "key": "Open Time:",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 1720
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 1723
+        }
+      },
+      {
+        "comment": "",
+        "key": "Close Time:",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 1733
+        }
+      },
+      {
+        "comment": "",
+        "key": "",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 1736
+        }
+      },
+      {
+        "comment": "",
+        "key": "Simulate Live Customer Speech",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 1754
+        }
+      },
+      {
+        "comment": "",
+        "key": "Analyze Screen",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 1776
+        }
+      },
+      {
+        "comment": "",
+        "key": "ACTIVE CAPTURE SOURCE",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 1801
+        }
+      },
+      {
+        "comment": "",
+        "key": "Analyzing...",
+        "location": {
+          "startingColumn": 57,
+          "startingLine": 1822
+        }
+      },
+      {
+        "comment": "",
+        "key": "Analyze Active Screen",
+        "location": {
+          "startingColumn": 74,
+          "startingLine": 1822
+        }
+      },
+      {
+        "comment": "",
+        "key": "VISUAL ANALYSIS ANSWER",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 1840
+        }
+      },
+      {
+        "comment": "",
+        "key": "Chat Copilot",
+        "location": {
+          "startingColumn": 19,
+          "startingLine": 1905
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ask AI helper...",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 1960
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sending...",
+        "location": {
+          "startingColumn": 45,
+          "startingLine": 1979
+        }
+      },
+      {
+        "comment": "",
+        "key": "Send",
+        "location": {
+          "startingColumn": 60,
+          "startingLine": 1979
+        }
+      }
+    ]
+  },
+  "version": 1
+}

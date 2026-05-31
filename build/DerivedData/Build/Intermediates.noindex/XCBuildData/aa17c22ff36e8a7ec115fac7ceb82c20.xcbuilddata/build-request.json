@@ -1,0 +1,64 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "b4f75a5af19f08b745bb7f73cd0e9373a6ad61a2a6f0b759a951c84f7db1082d"
+    }
+  ],
+  "containerPath" : "/Users/webbird/IOS DEV/CallCopilot/CallCopilot.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "arm64",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : false,
+      "platform" : "macosx",
+      "sdk" : "macosx26.2",
+      "sdkVariant" : "macos",
+      "supportedArchitectures" : [
+        "arm64e",
+        "arm64",
+        "x86_64"
+      ],
+      "targetArchitecture" : "arm64"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/webbird/IOS DEV/CallCopilot/build/DerivedData/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/webbird/IOS DEV/CallCopilot/build/DerivedData/Build/Products",
+      "derivedDataPath" : "/Users/webbird/IOS DEV/CallCopilot/build/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/webbird/IOS DEV/CallCopilot/build/DerivedData/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/webbird/IOS DEV/CallCopilot/build/DerivedData/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/webbird/IOS DEV/CallCopilot/build/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+          "SDKROOT" : "macosx26.2"
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

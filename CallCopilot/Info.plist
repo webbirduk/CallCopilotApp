@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>This app requires native system audio stream access to capture incoming client speech and process real-time English scripts.</string>
+    
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>This app requires access to speech recognition to parse incoming call audio into text scripts.</string>
+    
+    <key>NSMicrophoneUsageDescription</key>
+    <string>This app requires access to the microphone for real-time speech-to-text transcription.</string>
+</dict>
+</plist>

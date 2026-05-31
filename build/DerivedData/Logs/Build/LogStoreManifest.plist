@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>12</integer>
+	<key>logs</key>
+	<dict>
+		<key>28738A39-2B88-41A3-AA56-833E160BE698</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>28738A39-2B88-41A3-AA56-833E160BE698.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>W</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>3</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>CallCopilot project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>CallCopilot</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project CallCopilot with scheme CallCopilot and configuration Debug</string>
+			<key>timeStartedRecording</key>
+			<real>801821648.29823303</real>
+			<key>timeStoppedRecording</key>
+			<real>801821672.873276</real>
+			<key>title</key>
+			<string>Building project CallCopilot with scheme CallCopilot and configuration Debug</string>
+			<key>uniqueIdentifier</key>
+			<string>28738A39-2B88-41A3-AA56-833E160BE698</string>
+		</dict>
+		<key>300CB60C-F79C-46E1-A493-3E0C4BB75754</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>300CB60C-F79C-46E1-A493-3E0C4BB75754.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>W</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>3</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>CallCopilot project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>CallCopilot</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project CallCopilot with scheme CallCopilot and configuration Debug</string>
+			<key>timeStartedRecording</key>
+			<real>801821570.882146</real>
+			<key>timeStoppedRecording</key>
+			<real>801821596.32069099</real>
+			<key>title</key>
+			<string>Building project CallCopilot with scheme CallCopilot and configuration Debug</string>
+			<key>uniqueIdentifier</key>
+			<string>300CB60C-F79C-46E1-A493-3E0C4BB75754</string>
+		</dict>
+		<key>A736DE5F-DE6A-4182-B579-D3D19333639A</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>A736DE5F-DE6A-4182-B579-D3D19333639A.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>W</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>2</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>CallCopilot project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>CallCopilot</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project CallCopilot with scheme CallCopilot and configuration Debug</string>
+			<key>timeStartedRecording</key>
+			<real>801821721.29857397</real>
+			<key>timeStoppedRecording</key>
+			<real>801821742.826666</real>
+			<key>title</key>
+			<string>Building project CallCopilot with scheme CallCopilot and configuration Debug</string>
+			<key>uniqueIdentifier</key>
+			<string>A736DE5F-DE6A-4182-B579-D3D19333639A</string>
+		</dict>
+	</dict>
+</dict>
+</plist>
